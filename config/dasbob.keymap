@@ -46,13 +46,14 @@
             bindings = <&kp>, <&kp>;
         };
 
-        // Alt+Q = Tab, Alt+; = Insert (QMK key overrides)
+        // Alt+Q = Alt+Tab, Alt+; = Insert
         q_tab: q_tab {
             compatible = "zmk,behavior-mod-morph";
             label = "Q_TAB";
             #binding-cells = <0>;
             bindings = <&kp Q>, <&kp TAB>;
             mods = <(MOD_LALT)>;
+            keep-mods = <(MOD_LALT)>;
         };
 
         semi_ins: semi_ins {

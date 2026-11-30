@@ -36,6 +36,7 @@
 - **Homerow Mods**: R, S, T, N, E, I (timeless mods like SM_TD)
 - **Layer Taps**: Space (→ Layer 1), Backspace, Delete, Escape (mod-taps)
 - **Combos**: Q+W = Tab
+- **Alt+Tab**: Linken Daumen für Alt halten und Q drücken
 - **Macros**: Fun Layer G = Triple Shift
 - **ZMK Studio**: Fun Layer, unterste Reihe ganz rechts = Studio Unlock (Studio läuft über den Dongle per USB)
 

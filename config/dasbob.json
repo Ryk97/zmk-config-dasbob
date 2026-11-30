@@ -116,6 +116,14 @@
       "TRIPLE_SHIFT": "&kp LSFT &kp LSFT &kp LSFT"
     },
     "behaviors": {
+      "q_tab": {
+        "type": "mod-morph",
+        "key_position": 0,
+        "normal": "&kp Q",
+        "morphed": "&kp TAB",
+        "mods": ["MOD_LALT"],
+        "keep_mods": ["MOD_LALT"]
+      },
       "homerow_mods": {
         "type": "hold-tap",
         "tapping_term_ms": 180,
